@@ -1,0 +1,260 @@
+You are generating a website for DoBu Martial Arts, a martial arts gym that provides multiple martial arts classes, fitness training, and self-defence courses.
+The website must promote the gym and support key business operations.
+
+The website is being created for WebSpace, a web-development company specialising in custom-built websites with high accessibility, clean UI, and fast performance.
+
+📌 CLIENT REQUIREMENTS – INCLUDE ALL OF THESE
+
+The DoBu Martial Arts website MUST:
+
+Promote the gym
+
+Provide full information about:
+
+The different martial arts they offer
+
+Class times
+
+Prices and membership options
+
+Allow customers to create an account to manage memberships (mock UI only; no backend needed)
+
+Provide social features, such as:
+
+Forum page (simple UI placeholder)
+
+Social media integration buttons
+
+Be visually appealing, easy to use, mobile friendly, and accessible
+
+Include every table shown below exactly on the website
+
+📌 CONTENT TO INCLUDE ON THE WEBSITE
+
+(THIS MUST APPEAR EXACTLY AS PROVIDED)
+
+🏷️ PRICES AND MEMBERSHIP OPTIONS
+Membership Type	Price
+Basic (1 martial art – 2 sessions per week) – monthly fee	£25.00
+Intermediate (1 martial art – 3 sessions per week) – monthly fee	£35.00
+Advanced (any 2 martial arts – 5 sessions per week) – monthly fee	£45.00
+Elite (Unlimited classes)	£60.00
+Private martial arts tuition – per hour	£15.00
+Junior membership – can attend all-kids martial arts sessions	£25.00
+🏷️ SPECIALIST COURSES & FITNESS TRAINING
+Course / Service	Price
+Six-week beginners’ self-defence course (2 × 1-hour session per week)	£180.00
+Use of fitness room – per visit	£6.00
+Personal fitness training – per hour	£35.00
+⏰ MARTIAL ARTS CLASS TIMETABLE
+06:00–07:30
+
+Monday: Jiu-jitsu
+
+Tuesday: Karate
+
+Wednesday: Judo
+
+Thursday: Jiu-jitsu
+
+Friday: —
+
+Saturday: —
+
+Sunday: —
+
+08:00–10:00
+
+Monday: Muay Thai
+
+Tuesday: Private tuition
+
+Wednesday: Private tuition
+
+Thursday: Private tuition
+
+Friday: Jiu-jitsu
+
+Saturday: Private tuition
+
+Sunday: Private tuition
+
+10:30–12:00
+
+Monday–Friday: Private tuition
+
+Saturday: Judo
+
+Sunday: Karate
+
+13:00–14:30
+
+Monday–Friday: Open mat / personal practice
+
+Saturday: Karate
+
+Sunday: Judo
+
+15:00–17:00
+
+Monday: Kids jiu-jitsu
+
+Tuesday: Kids judo
+
+Wednesday: Kids karate
+
+Thursday: Kids jiu-jitsu
+
+Friday: Kids judo
+
+Saturday: Muay Thai
+
+Sunday: Jiu-jitsu
+
+17:30–19:00
+
+Monday: Karate
+
+Tuesday: Muay Thai
+
+Wednesday: Judo
+
+Thursday: Jiu-jitsu
+
+Friday: Muay Thai
+
+Saturday: —
+
+Sunday: —
+
+19:00–21:00
+
+Monday: Jiu-jitsu
+
+Tuesday: Judo
+
+Wednesday: Jiu-jitsu
+
+Thursday: Karate
+
+Friday: —
+
+Saturday: Private tuition
+
+Sunday: —
+
+👨‍🏫 INSTRUCTOR DETAILS
+Name & Job	Details
+Mauricio Gomez (gym owner/head martial arts coach)	Coaches in all martial arts; 4th Dan Blackbelt judo; 3rd Dan Blackbelt jiu-jitsu; 1st Dan Blackbelt karate; Accredited Muay Thai coach
+Sarah Nova (assistant martial arts coach)	5th Dan karate
+Guy Victory (assistant martial arts coach)	2nd Dan Blackbelt jiu-jitsu; 1st Dan Blackbelt judo
+Morris Davis (assistant martial arts coach)	Accredited Muay Thai coach; 3rd Dan Blackbelt karate
+Traci Santiago (fitness coach)	BSc in Sports Science; Qualified in health and nutrition; Specialises in strength and conditioning for combat athletes
+Harpreet Kaur (fitness coach)	BSc in Physiotherapy; MSc in Sports Science
+🎨 WEBSITE STRUCTURE & FEATURES REQUIRED
+
+Make the website with these pages:
+
+1. Home Page
+
+Hero banner showing martial arts imagery
+
+Overview of DoBu Martial Arts
+
+Buttons to view Timetable, Prices, and Membership
+
+Call to action: “Join DoBu Martial Arts Today!”
+
+2. Martial Arts We Teach
+
+Jiu-jitsu
+
+Karate
+
+Judo
+
+Muay Thai
+
+Fitness training
+
+Self-defence courses
+
+Each section must include images + short description
+
+3. Membership & Prices Page
+
+Include full memberships table
+
+Include specialist courses table
+
+Buttons: “Create Account” and “Purchase Membership”
+
+4. Class Timetable Page
+
+Display the full timetable table clearly
+
+Make it visually easy to read (grid layout)
+
+5. Instructors Page
+
+Display instructor table
+
+Include profile photos (use stock placeholders)
+
+6. Create Account Page
+
+Registration form (UI only):
+
+Name
+
+Email
+
+Password
+
+Membership type (dropdown)
+
+Login form
+
+Dashboard mockup showing:
+
+Membership status
+
+Upcoming classes
+
+Edit account button
+
+7. Social / Community Page
+
+Add simple forum-style section
+
+Add buttons linking to Facebook, Instagram, TikTok
+
+Placeholder posts (mock)
+
+8. Contact Page
+
+Contact form
+
+Google Maps embed placeholder
+
+Opening hours
+
+🎯 ADDITIONAL REQUIREMENTS
+
+Use clean, modern design
+
+Use a bright red-black martial arts theme
+
+Fully responsive layout
+
+Accessibility-friendly (alt text, ARIA roles)
+
+Add a responsive navigation bar
+
+Add footer with:
+
+Social media links
+
+Address
+
+Copyright
